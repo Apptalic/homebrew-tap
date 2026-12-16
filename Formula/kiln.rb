@@ -1,8 +1,8 @@
 class Kiln < Formula
   desc "Build, test and ship mobile apps from your own Mac, with a web UI"
   homepage "https://www.npmjs.com/package/kiln-ci"
-  url "https://registry.npmjs.org/kiln-ci/-/kiln-ci-0.14.0.tgz"
-  sha256 "647fd32732e919c0e02684057a31ce164f5b809587bd27228dbb210cc6490e9d"
+  url "https://registry.npmjs.org/kiln-ci/-/kiln-ci-0.15.0.tgz"
+  sha256 "0424cca4fbb02aabf867ccf0d9ed9fbf0b9770bb3217c091e8f42bf9d3808b3e"
   license "MIT"
 
   depends_on "node"
